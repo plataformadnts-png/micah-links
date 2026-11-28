@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Micah Dubitzky — All Links</title>
+<meta name="description" content="Jazz vocalist, media creator and founder of Bowtie Shelter Bachelors. Every site, project and contact of Micah Dubitzky in one place.">
+<meta property="og:title" content="Micah Dubitzky — All Links">
+<meta property="og:description" content="Music, charity and every corner of Micah's world in one place.">
+<meta property="og:image" content="img/micah-stage.jpg">
+<link rel="icon" href="img/bowtie-logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0d0b0a; --ink-2:#16120f; --line:rgba(243,230,214,.14);
+  --cream:#f3e6d6; --muted:#b9ab9a; --gold:#e2b860; --gold-2:#b88f3e;
+  --wine:#5a0d1b; --wine-2:#8e1b2c; --red:#c8102e;
+  --serif:'Bodoni Moda',Georgia,serif; --sans:'DM Sans',system-ui,sans-serif; --bebas:'Bebas Neue',Impact,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+.eyebrow{font:700 12px/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font:700 14px/1 var(--sans);letter-spacing:.04em;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:#1b1307}
+.btn-gold:hover{background:#f0cc7c}
+.btn-line{border:1px solid rgba(226,184,96,.55);color:var(--cream)}
+.btn-line:hover{background:rgba(226,184,96,.12)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:20;background:rgba(13,11,10,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.mono{font:italic 500 26px/1 var(--serif);color:var(--cream)}
+.mono b{color:var(--gold);font-weight:500}
+.top nav{display:flex;gap:26px;font-size:14px;color:var(--muted)}
+.top nav a:hover{color:var(--cream)}
+.top .btn{padding:10px 16px;font-size:13px}
+
+/* hero */
+.hero{position:relative;padding:72px 0 96px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 78% 40%,rgba(142,27,44,.45),transparent 70%),radial-gradient(40% 50% at 10% 10%,rgba(226,184,96,.10),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font:400 clamp(48px,7vw,96px)/.95 var(--serif);letter-spacing:-.02em;margin:18px 0 22px}
+.hero h1 i{color:var(--gold)}
+.roles{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.roles span{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;color:var(--cream);background:rgba(255,255,255,.03)}
+.hero p.lead{font-size:18px;color:var(--muted);max-width:520px;margin-bottom:30px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.stage{position:relative;display:flex;justify-content:center;align-items:center;min-height:640px}
+.portrait{position:absolute;left:0;top:40px;width:62%;aspect-ratio:4/5;border-radius:28px;overflow:hidden;box-shadow:0 40px 80px rgba(0,0,0,.55)}
+.portrait img{width:100%;height:100%;object-fit:cover;filter:saturate(.95)}
+.portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(13,11,10,.75))}
+.portrait figcaption{position:absolute;left:18px;bottom:16px;z-index:1;font:italic 18px var(--serif);color:var(--cream)}
+.hero-phone{position:relative;margin-left:auto;margin-right:2%;z-index:2}
+.picker{position:absolute;right:calc(2% + 300px);bottom:20px;z-index:3;display:none}
+
+/* phone mockup */
+.phone{--w:280px;width:var(--w);aspect-ratio:9/19.5;border-radius:calc(var(--w)*.15);background:#111;padding:calc(var(--w)*.035);
+  box-shadow:0 0 0 2px #2a2a2e,0 0 0 calc(var(--w)*.012) #0a0a0b,0 50px 90px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.06);position:relative}
+.phone::before{content:"";position:absolute;top:calc(var(--w)*.06);left:50%;width:calc(var(--w)*.075);aspect-ratio:1;border-radius:50%;background:#050506;transform:translateX(-50%);z-index:3;box-shadow:inset 0 0 0 2px #1b1b1f}
+.phone::after{content:"";position:absolute;right:calc(var(--w)*-.018);top:28%;width:calc(var(--w)*.015);height:12%;border-radius:2px;background:#2a2a2e}
+.screen{position:relative;width:100%;height:100%;border-radius:calc(var(--w)*.12);overflow:hidden;background:#000}
+.screen .bar{position:absolute;inset:0 0 auto 0;height:calc(var(--w)*.11);z-index:2;display:flex;justify-content:space-between;align-items:center;padding:0 calc(var(--w)*.1);font:600 calc(var(--w)*.04)/1 var(--sans);color:#fff;background:#000}
+.screen img.site{position:absolute;left:0;top:calc(var(--w)*.11);width:100%;height:auto;will-change:transform;animation:scrollsite var(--dur,40s) ease-in-out infinite alternate;animation-play-state:paused}
+.phone.on .screen img.site{animation-play-state:running}
+.screen img.site.fade{transition:opacity .5s}
+@keyframes scrollsite{0%,6%{transform:translateY(0)}94%,100%{transform:translateY(var(--end,0))}}
+
+/* hero site tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.tabs button{appearance:none;border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:999px;padding:8px 14px;font:500 13px var(--sans);cursor:pointer;transition:.2s}
+.tabs button[aria-pressed="true"]{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.tabs button:hover{color:var(--cream)}
+.now{margin-top:14px;font-size:14px;color:var(--muted);min-height:44px}
+.now b{color:var(--cream);font-weight:500}
+
+/* worlds */
+section{padding:110px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:54px;flex-wrap:wrap}
+.head h2{font:400 clamp(40px,5.5vw,72px)/1 var(--serif);letter-spacing:-.02em;max-width:760px}
+.head h2 i{color:var(--gold)}
+.head p{max-width:400px;color:var(--muted)}
+.world{border-top:1px solid var(--line);padding:56px 0}
+.world-title{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:baseline;margin-bottom:38px}
+.world-title .n{font:italic 400 64px/1 var(--serif);color:var(--gold)}
+.world-title h3{font:400 clamp(30px,3.4vw,44px)/1.05 var(--serif)}
+.world-title p{grid-column:2;color:var(--muted);max-width:620px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cards.two{grid-template-columns:repeat(2,1fr)}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:26px;background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.01));overflow:hidden;transition:border-color .25s,transform .25s}
+.card:hover{border-color:rgba(226,184,96,.5);transform:translateY(-4px)}
+.card .shot{display:flex;justify-content:center;padding:34px 0 0;background:radial-gradient(70% 60% at 50% 100%,rgba(226,184,96,.16),transparent 70%);height:430px;overflow:hidden}
+.card .shot .phone{--w:220px}
+.card .body{padding:26px 26px 28px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card .url{font:500 13px var(--sans);color:var(--gold);letter-spacing:.02em}
+.card h4{font:500 26px/1.1 var(--serif)}
+.card p{color:var(--muted);font-size:15px}
+.card .say{border-left:2px solid var(--gold);padding-left:12px;font:italic 15px/1.5 var(--serif);color:var(--cream)}
+.card .go{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font:700 14px var(--sans);color:var(--cream)}
+.card .go::after{content:"→";transition:transform .2s}
+.card:hover .go::after{transform:translateX(4px)}
+
+/* charity world gets the Bowtie palette */
+.world.charity{background:linear-gradient(180deg,rgba(90,13,27,.55),rgba(90,13,27,.15));border-radius:36px;border:none;padding:56px 40px;margin:20px 0}
+.world.charity .n{color:#ffb4a8}
+.world.charity .card{background:rgba(20,4,8,.35);border-color:rgba(255,180,168,.18)}
+.world.charity .card .url{color:#ffb4a8}
+.world.charity .card .say{border-color:var(--red)}
+.world.charity .shot{background:radial-gradient(70% 60% at 50% 100%,rgba(200,16,46,.35),transparent 70%)}
+.bowtie-badge{display:flex;align-items:center;gap:14px;margin:-6px 0 30px}
+.bowtie-badge img{width:64px;height:64px;border-radius:50%}
+.bowtie-badge span{font:400 30px/1 var(--bebas);letter-spacing:.06em;color:#fff}
+
+/* contact */
+.contact{background:var(--ink-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:start}
+.big-wa{display:flex;flex-direction:column;gap:18px;padding:40px;border-radius:30px;background:linear-gradient(135deg,#123d2b,#0c241a);border:1px solid rgba(37,211,102,.3)}
+.big-wa h3{font:400 clamp(32px,3.6vw,48px)/1.05 var(--serif)}
+.big-wa p{color:#cfe8da}
+.big-wa .btn{align-self:flex-start;background:#25d366;color:#05210f}
+.links{display:grid;gap:12px}
+.link{display:flex;align-items:center;gap:16px;padding:18px 20px;border:1px solid var(--line);border-radius:18px;transition:.2s}
+.link:hover{border-color:rgba(226,184,96,.5);background:rgba(226,184,96,.06)}
+.link .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.05);flex:none}
+.link .ic svg{width:22px;height:22px}
+.link b{display:block;font-weight:500}
+.link small{color:var(--muted);font-size:13px}
+.link .arr{margin-left:auto;color:var(--gold)}
+
+/* gratitude */
+.thanks-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.thanks{border:1px solid var(--line);border-radius:26px;padding:30px}
+.thanks h3{font:italic 400 28px/1.1 var(--serif);margin-bottom:18px;color:var(--gold)}
+.thanks li{list-style:none;display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.thanks li:last-child{border:none}
+.thanks li span{color:var(--muted);text-align:right;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.thanks a.more{display:inline-block;margin-top:14px;color:var(--gold);font-weight:700;font-size:14px}
+.quote{margin:70px auto 0;max-width:820px;text-align:center;font:italic 400 clamp(26px,3vw,38px)/1.3 var(--serif)}
+.quote small{display:block;margin-top:16px;font:700 12px var(--sans);letter-spacing:.28em;color:var(--gold);font-style:normal}
+
+footer{padding:56px 0 70px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:30px}
+footer b{color:var(--cream);font-weight:500}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .hero .wrap,.contact-grid{grid-template-columns:1fr}
+  .stage{min-height:600px}
+  .cards,.thanks-grid{grid-template-columns:1fr 1fr}
+  .top nav{display:none}
+}
+@media (max-width:640px){
+  .hero{padding:40px 0 70px}
+  .stage{min-height:auto;flex-direction:column;gap:0}
+  .portrait{position:relative;width:100%;top:0}
+  .hero-phone{margin:-120px auto 0}
+  .hero-phone .phone{--w:240px}
+  .cards,.cards.two,.thanks-grid{grid-template-columns:1fr}
+  .portrait figcaption{top:16px;bottom:auto}
+  .world.charity{padding:44px 18px;border-radius:26px}
+  .world-title{grid-template-columns:1fr}
+  .world-title p{grid-column:1}
+  .big-wa{padding:28px}
+  section{padding:80px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  .screen img.site{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mono" href="#top" aria-label="Micah Dubitzky, top of page">Micah <b>D.</b></a>
+    <nav aria-label="Sections">
+      <a href="#worlds">Projects</a><a href="#contact">Contact</a><a href="#gratitude">Gratitude</a>
+    </nav>
+    <a class="btn btn-gold" href="https://wa.me/18608186581?text=Hi%20Micah!%20I%20found%20you%20through%20your%20links%20page." target="_blank" rel="noopener">Book Micah</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Miami · Jazz · Charity</p>
+      <h1 id="h1">Micah<br><i>Dubitzky</i></h1>
+      <div class="roles"><span>Jazz vocalist</span><span>Media creator</span><span>Founder, Bowtie Shelter Bachelors</span></div>
+      <p class="lead">A classically trained voice bringing the golden age of jazz to Miami, and using music and media to help shelter dogs find a home. Every site and project, in one place.</p>
+      <div class="ctas">
+        <a class="btn btn-gold" href="https://wa.me/18608186581?text=Hi%20Micah!%20I%20found%20you%20through%20your%20links%20page." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.8-.7 13.8 13.8 0 0 1-5.2-4.6c-.4-.6-1.1-1.6-1.1-3s.7-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.4Z"/></svg>
+          WhatsApp Micah</a>
+        <a class="btn btn-line" href="#worlds">See every project</a>
+      </div>
+    </div>
+
+    <div class="stage">
+      <figure class="portrait reveal"><img src="img/micah-stage.jpg" alt="Micah Dubitzky singing live in a tuxedo at Triton Studios" width="800" height="1000" fetchpriority="high"><figcaption>Live at Triton Studios</figcaption></figure>
+      <div class="hero-phone">
+        <div class="phone on" id="heroPhone">
+          <div class="screen"><div class="bar"><span>9:41</span><span>●●● ▮</span></div>
+            <img class="site fade" id="heroShot" src="shots/home.webp" alt="micahdubitzky.com on a phone">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="tabs" role="group" aria-label="Preview a site on the phone" id="tabs"></div>
+    <p class="now" id="now" aria-live="polite"></p>
+  </div>
+</section>
+
+<section id="worlds" aria-labelledby="h2w">
+  <div class="wrap">
+    <div class="head reveal">
+      <h2 id="h2w">Three worlds, <i>one voice.</i></h2>
+      <p>Each site has its own mission. Tap a phone to visit it, and use the line under it to tell people what it's about.</p>
+    </div>
+    <div id="worldsList"></div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="h2c">
+  <div class="wrap contact-grid">
+    <div class="big-wa reveal">
+      <p class="eyebrow" style="color:#7de3a6">Bookings · Collaborations · Adoptions</p>
+      <h3 id="h2c">Let's make something beautiful together.</h3>
+      <p>Weddings, galas, private evenings, concerts, brand partnerships or helping a shelter dog get seen: the fastest way to reach Micah is WhatsApp.</p>
+      <a class="btn" href="https://wa.me/18608186581?text=Hi%20Micah!%20I%20found%20you%20through%20your%20links%20page." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.8-.7 13.8 13.8 0 0 1-5.2-4.6c-.4-.6-1.1-1.6-1.1-3s.7-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.4Z"/></svg>
+        Message on WhatsApp</a>
+    </div>
+    <div class="links reveal" id="contactLinks"></div>
+  </div>
+</section>
+
+<section id="gratitude" aria-labelledby="h2g">
+  <div class="wrap">
+    <div class="head reveal">
+      <h2 id="h2g">With <i>gratitude.</i></h2>
+      <p>No voice is built alone. The teachers, musicians and crew behind the music.</p>
+    </div>
+    <div class="thanks-grid">
+      <div class="thanks reveal">
+        <h3>Teachers</h3>
+        <ul>
+          <li>Craig Brown<span>Core vocal technique</span></li>
+          <li>Joshua Carswell<span>Performance &amp; advanced technique</span></li>
+          <li>His father · Emerson Bailey · Dr. Emily Riggs · David Ballena<span>Teachers of voice</span></li>
+        </ul>
+        <a class="more" href="https://micahdubitzky.com/gratitude" target="_blank" rel="noopener">Meet his teachers →</a>
+      </div>
+      <div class="thanks reveal">
+        <h3>The band</h3>
+        <ul>
+          <li>Izzy Thomas<span>Keys</span></li>
+          <li>Ranses Colon<span>Bass</span></li>
+          <li>Coky Garcia<span>Drums</span></li>
+          <li>Richard Bravo<span>Drums &amp; producer, Dawn</span></li>
+          <li>Kike Purizaga<span>Piano, Dawn</span></li>
+        </ul>
+      </div>
+      <div class="thanks reveal">
+        <h3>Crew &amp; partners</h3>
+        <ul>
+          <li>Michele Sandberg<span>Videographer</span></li>
+          <li>Ian Mercel<span>Audio engineer</span></li>
+          <li>Triton Studios<span>Hollywood, FL</span></li>
+          <li>Miami-Dade Animal Services<span>Shelter partner</span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="quote reveal">“Dedicating yourself to helping an animal, or a person, goes beyond yourself.”<small>MICAH DUBITZKY</small></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 <b>Micah Dubitzky</b> · Miami, FL</span>
+    <span>Websites, design &amp; video: <b>Matheus Dantas</b></span>
+  </div>
+</footer>
+
+<script>
+const SITES = [
+  {k:'home', world:0, name:'Micah Dubitzky — Jazz Vocalist', url:'micahdubitzky.com', href:'https://micahdubitzky.com',
+   about:'The official artist site: classic jazz soul with timeless elegance, his music, videos and how to book him for live performances.',
+   say:'A refined jazz voice for weddings, galas, private events and concerts in Miami.'},
+  {k:'dawn', world:0, name:'Dawn — The New Album', url:'micahdubitzky.com/dawn', href:'https://micahdubitzky.com/dawn',
+   about:'Five timeless standards sung by a classically trained voice: Fly Me to the Moon, The Way You Look Tonight, L.O.V.E, My Way and My Funny Valentine.',
+   say:'My new album Dawn is out on Spotify, YouTube and every streaming platform.'},
+  {k:'about-me', world:0, name:'About Micah', url:'micahdubitzky.com/about-me', href:'https://micahdubitzky.com/about-me',
+   about:'Nearly a decade studying voice around the world: a degree in vocal performance, major opera and concert roles and the Opera Viva program.',
+   say:'From opera stages to the golden age of jazz, this is my story.'},
+  {k:'charity', world:1, name:'Bowtie Shelter Bachelors', url:'micahdubitzky.com/charity', href:'https://micahdubitzky.com/charity',
+   about:'Original songs and media for shelter dogs, made with Miami-Dade Animal Shelter to promote adopting over shopping.',
+   say:'Our mission: 100 shelter-dog playtime and media days, so every dog gets seen and finds a home faster.'},
+  {k:'meet-theo', world:1, name:'Meet Theo', url:'micahdubitzky.com/meet-theo', href:'https://micahdubitzky.com/meet-theo',
+   about:'Our first Bachelor Spotlight: Theo, a gentle 6-year-old terrier mix (ID A2725675) waiting at Miami-Dade Animal Services in Doral.',
+   say:'Theo is still looking for his person. Visit him, share him, or adopt him.'},
+  {k:'bowtie-family', world:1, name:'The Bowtie Family', url:'micahdubitzky.com/bowtie-family', href:'https://micahdubitzky.com/bowtie-family',
+   about:'A not-for-profit line built around the movement: wear it, feed it, fund it. Every dollar goes back to Miami shelter dogs.',
+   say:'Not merch, a movement. Every piece helps a shelter dog get seen.'},
+  {k:'socials', world:2, name:'Socials', url:'micahdubitzky.com/socials', href:'https://micahdubitzky.com/socials',
+   about:'Every corner of Micah’s world in one place: the artist page, the charity, the fan page and his personal page.',
+   say:'Follow along: music, charity, fans and everyday life.'},
+  {k:'gratitude', world:2, name:'Gratitude', url:'micahdubitzky.com/gratitude', href:'https://micahdubitzky.com/gratitude',
+   about:'The teachers whose guidance shaped the artist he is today, with links to study with them.',
+   say:'No voice is built alone. These are the people who helped me get here.'},
+];
+const WORLDS = [
+  {t:'The Artist', d:'Jazz vocals, the album Dawn and the story behind the voice.'},
+  {t:'Bowtie Shelter Bachelors', d:'Music and media that help Miami shelter dogs find a home. A little love, a big difference.', charity:true},
+  {t:'Connect', d:'Where to follow Micah, and the people who made the journey possible.'},
+];
+const CONTACT = [
+  {t:'Instagram', s:'@micahdubitzky · official artist page', h:'https://www.instagram.com/micahdubitzky', ic:'ig'},
+  {t:'Bowtie Shelter Bachelors', s:'@bowtieshelterbachelors · the charity', h:'https://www.instagram.com/bowtieshelterbachelors/', ic:'ig'},
+  {t:'Fan page', s:'@themicahlovers', h:'https://www.instagram.com/themicahlovers', ic:'ig'},
+  {t:'YouTube', s:'Full live sessions and videos', h:'https://www.youtube.com/@micahdubitzky4619/videos', ic:'yt'},
+  {t:'Spotify', s:'Listen to Dawn', h:'https://open.spotify.com/album/6hkfCpT9i6P5dnzy1jIBT8', ic:'sp'},
+  {t:'Email', s:'micahdubitzky@gmail.com', h:'mailto:micahdubitzky@gmail.com', ic:'em'},
+  {t:'Call', s:'+1 (860) 818-6581', h:'tel:+18608186581', ic:'ph'},
+];
+const ICONS = {
+  ig:'<svg viewBox="0 0 24 24" fill="none" stroke="#e2b860" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#e2b860"/></svg>',
+  yt:'<svg viewBox="0 0 24 24" fill="#e2b860"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.4-1.2.4-3.8.4-3.8s0-2.6-.4-3.8ZM10 15V9l5.2 3L10 15Z"/></svg>',
+  sp:'<svg viewBox="0 0 24 24" fill="none" stroke="#e2b860" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M7 9.5c3.5-1 7-.6 10 1M7.5 12.8c3-.8 5.8-.4 8.3.9M8 16c2.3-.6 4.5-.3 6.4.7"/></svg>',
+  em:'<svg viewBox="0 0 24 24" fill="none" stroke="#e2b860" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>',
+  ph:'<svg viewBox="0 0 24 24" fill="none" stroke="#e2b860" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>',
+};
+const phone = (s, w) => `<div class="phone" style="--w:${w}px"><div class="screen"><div class="bar"><span>9:41</span><span>●●● ▮</span></div><img class="site" src="shots/${s.k}.webp" alt="${s.url} on a phone" loading="lazy"></div></div>`;
+
+// worlds
+const wl = document.getElementById('worldsList');
+WORLDS.forEach((w, i) => {
+  const items = SITES.filter(s => s.world === i);
+  wl.insertAdjacentHTML('beforeend', `<div class="world reveal ${w.charity ? 'charity' : ''}">
+    <div class="world-title"><span class="n">0${i + 1}</span><div><h3>${w.t}</h3></div><p>${w.d}</p></div>
+    ${w.charity ? '<div class="bowtie-badge"><img src="img/bowtie-logo.webp" alt="" width="64" height="64"><span>A little love. A big difference.</span></div>' : ''}
+    <div class="cards ${items.length === 2 ? 'two' : ''}">${items.map(s => `<a class="card" href="${s.href}" target="_blank" rel="noopener">
+      <div class="shot">${phone(s, 220)}</div>
+      <div class="body"><span class="url">${s.url}</span><h4>${s.name}</h4><p>${s.about}</p><p class="say">“${s.say}”</p><span class="go">Visit the site</span></div></a>`).join('')}</div></div>`);
+});
+// contact links
+document.getElementById('contactLinks').innerHTML = CONTACT.map(c =>
+  `<a class="link" href="${c.h}" ${c.h.startsWith('http') ? 'target="_blank" rel="noopener"' : ''}><span class="ic">${ICONS[c.ic]}</span><span><b>${c.t}</b><small>${c.s}</small></span><span class="arr" aria-hidden="true">→</span></a>`).join('');
+
+// scroll each screenshot from top to bottom inside its phone
+function fit(img) {
+  const set = () => {
+    const sh = img.parentElement.clientHeight - img.offsetTop, ih = img.clientHeight;
+    if (!ih) return;
+    img.style.setProperty('--end', `-${Math.max(0, ih - sh)}px`);
+    img.style.setProperty('--dur', `${Math.max(10, (ih - sh) / 55)}s`);
+  };
+  img.complete ? set() : img.addEventListener('load', set, {once: true});
+  return set;
+}
+const fits = [...document.querySelectorAll('.screen img.site')].map(fit);
+addEventListener('resize', () => fits.forEach(f => f()));
+
+// animate only phones on screen; reveal on scroll
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.target.classList.contains('phone')) e.target.classList.toggle('on', e.isIntersecting);
+  else if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+}), {threshold: .12});
+document.querySelectorAll('.card .phone, .reveal').forEach(el => io.observe(el));
+
+// hero phone: tap a site to preview it, or let it cycle
+const tabs = document.getElementById('tabs'), shot = document.getElementById('heroShot'), now = document.getElementById('now');
+let cur = 0, timer;
+function show(i, user) {
+  cur = i; const s = SITES[i];
+  tabs.querySelectorAll('button').forEach((b, j) => b.setAttribute('aria-pressed', j === i));
+  shot.style.opacity = 0;
+  setTimeout(() => { shot.src = `shots/${s.k}.webp`; shot.alt = `${s.url} on a phone`; fits[0]();
+    shot.style.animation = 'none'; shot.offsetHeight; shot.style.animation = ''; shot.style.opacity = 1; }, 250);
+  now.innerHTML = `<b>${s.name}</b> — ${s.say} <a href="${s.href}" target="_blank" rel="noopener" style="color:var(--gold)">Open ↗</a>`;
+  clearInterval(timer); timer = setInterval(() => show((cur + 1) % SITES.length), user ? 16000 : 9000);
+}
+SITES.forEach((s, i) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = s.name.split(' — ')[0];
+  b.addEventListener('click', () => show(i, true)); tabs.appendChild(b); });
+shot.addEventListener('load', () => fits[0]());
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) { tabs.querySelector('button').setAttribute('aria-pressed', true); now.innerHTML = `<b>${SITES[0].name}</b> — ${SITES[0].say}`; }
+else show(0);
+</script>
+</body>
+</html>
